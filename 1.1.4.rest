@@ -1,0 +1,125 @@
+1.1.4 If it’s raining….                                        Name:
+
+
+A Boolean expression is an expression that evaluates to true or false, such as “It is raining outside”, or in a more Java-like statement, “weather is raining”. In this part of the activity, you will use Boolean expressions and string methods to recommend a course of action based on the weather. For example, you can determine, “If it is raining, take your umbrella with you!”
+
+
+Blue J Activity
+
+
+1. Open BlueJ and create a new project called “Weather”.
+
+
+2. Create a new class called StringTester, deleting the auto-generated code and replacing it with a main method as you have done previously.
+
+
+3. Using String Methods as a reference, create a new String called weatherCondition.  Give it a value of one of the descriptions from the “Conditions Codes” table in Yahoo! Weather condition codes found here: https://developer.yahoo.com/weather/documentation.html#codes
+
+
+4. Write an output statement to print to the console the number of characters in weatherCondition.
+
+
+5. Write an output statement that uses the substring method in such a way that the first word
+of condition codes 5, 6, 7, 14, 18, 22, 24, 31, 32, 35, 41, and 43 will print correctly. (As in, how do I print the first 5 characters?)
+
+
+6. If called when weatherCondition stores the value of condition code 39, scattered thunderstorms, what would the following statement print?
+System.out.println(weatherCondition.indexOf("thunder"));
+
+
+7. In your BlueJ project, create a new class called WeatherConditionals.
+
+
+8. Replace the default constructor and method with the following:
+  
+
+
+
+
+
+9. Between the keyword return and the semicolon (within the body of the getWeatherAdvice method), there should be an expression that evaluates to a String. To construct the String, you will use the concatenation operator. For example, if the value of temperature is 32 and the description is "heavy snow", the return value would be "32 degrees and heavy snow." (Don’t forget the period.)
+
+
+Finish the code above by completing what your return statement would be to print the string "32 degrees and heavy snow."
+
+
+
+
+10. In StringTester, within the main method, add the following just before the closed curly brace:
+
+
+System.out.println(WeatherConditionals.getWeatherAdvice(32, "heavy snow"));
+
+
+Run the main method of the StringTester class to verify that your work is correct.
+
+
+11.  Within the getWeatherAdvice method of the WeatherConditionals class, remove your return statement and create a variable of primitive type boolean with the identifier windy and a value false.
+
+
+12. Add a conditional statement (if statement) to your program to determine if the string description contains “windy” and set windy to true. 
+
+
+13. Use windy and temperature in another conditional statement to determine if it is not windy and also warm enough (more than 30 degrees) to go outside. You should have an if-else statement here. Test your program for the following results:
+
+
+  
+
+
+
+14. Add a conditional statement so that your getWeatherAdvice method can determine a weather condition where the description contains “snow” and the temperature is over 100 degrees. Return a message expressing disbelief at this combination. Test your program.
+
+
+
+
+________________
+
+
+Code on your own
+
+
+Planning for a Weather App
+Now that you have the necessary knowledge of conditionals, program your app to make
+recommendations based on several weather indications.
+
+
+15. A client wants an app that provides guidance as they prepare to go for a hike in the morning. You have access to the following information:
+
+
+temperature as an int
+windchill as an int
+humidity as an int
+description as a String
+
+
+The temperature and windchill units are Fahrenheit, and humidity represents a percentage. The description will be one of the Yahoo! Weather conditions in the table found here: https://developer.yahoo.com/weather/documentation.html#codes
+
+
+Write an outline/plan out how you would advise this client based on these inputs.
+
+
+
+
+
+
+16. Work with a partner to finalize your plan. Determine favorable (or unfavorable) hiking conditions, such as rain, heat, cold, and the other conditions listed.
+
+
+0% humidity, temp 50 f, 40 f windchill
+
+
+
+
+
+
+17. When you are ready, implement a new method within WeatherConditionals using the signature shown below and filling in the body of the method with conditionals that you designed in the previous two steps.
+  
+
+
+
+18. Call your method from StringTester, passing in various values to make sure that you have tested all of your boundary conditions. Testing boundary conditions means that you should test all of the conditions in your if statements, confirm that the correct code is executed, and that all statements can be reached or executed.
+
+
+
+
+19.  Paste screenshots of WeatherConditionals code here.  I will need to see the getHikingAdvice method and the getWeatherAdvice method. Also, paste a screenshot StringTester code showing how the getHikingAdvice method is envoked.
